@@ -19,7 +19,7 @@ It is not necessary to map all columns to RDF properties, but there are three re
 
 ### Other Properties
  
-**Alternate Concept (void:alternateOf):** According to the PROV Ontology, void:alternateOf is defined by "Two alternate entities present aspects of the same thing. These aspects may be the same or different, and the alternate entities may or may not overlap in time." This property presently applies only to mints, and is used to link together mints which occupy the same place during different fields of numismatics, time periods, or authorities, e.g., nm:constantinople, nm:istanbul, and nm:byzantium. It must be a Nomisma URI.
+**Alternate Concept (prov:alternateOf):** According to the PROV Ontology, void:alternateOf is defined by "Two alternate entities present aspects of the same thing. These aspects may be the same or different, and the alternate entities may or may not overlap in time." This property presently applies only to mints, and is used to link together mints which occupy the same place during different fields of numismatics, time periods, or authorities, e.g., nm:constantinople, nm:istanbul, and nm:byzantium. It must be a Nomisma URI.
 
 **Alternative Label (skos:altLabel):** There may be many alternative label columns. A language is required, but there are no constraints on the number of languages.
 
