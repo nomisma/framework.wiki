@@ -11,3 +11,7 @@ The application can be deployed on any platform, but a stable Linux server distr
 1. [Tomcat Authentication](https://github.com/nomisma/framework/wiki/Tomcat-Authentication)
 1. [Installing Apache2 and Enabling mod_proxy](https://github.com/nomisma/framework/wiki/Apache-Proxypass)
 1. [Installing Python's RDFLib for TTL and JSON-LD serializations](https://github.com/kerameikos/nomisma/wiki/Installing-RDFLib-for-TTL-JSON-serializations)
+
+# Administrative User Documentation
+
+* [Create/Update Nomisma IDs](https://github.com/nomisma/framework/wiki/Import-Update-IDs)
