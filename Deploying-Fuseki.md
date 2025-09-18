@@ -4,7 +4,7 @@ The functionality of Nomisma depends on an RDF triplestore and SPARQL endpoint. 
 Fuseki's download links and documentation are available at [https://jena.apache.org/documentation/fuseki2/).
 
 1. Download and unzip Fuseki WAR file from the [downloads](https://jena.apache.org/download/) page to the server. **Note:** These instructions do not function on Fuseki 5.5 (July 2025), but do on Fuseki 5.2 (October 2024)
-1. Rename the WAR file `mv jena-fuseki-war-5.5.0.war fuseki.war`
+1. Rename the WAR file `mv jena-fuseki-war-5.2.0.war fuseki.war`
 1. Create `/etc/fuseki` and set write permissions to tomcat for this folder: `sudo chown -R tomcat:tomcat /etc/fuseki`
 1. The /etc/fuseki folder must be made writeable by Tomcat by setting a configuration detailed [here](https://jena.apache.org/documentation/fuseki2/fuseki-server.html#fuseki-with-tomcat9-and-systemd) and restart Tomcat.
 1. Copy fuseki.war to `/var/lib/tomcat10/webapps`
