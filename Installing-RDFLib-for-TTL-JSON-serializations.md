@@ -2,8 +2,7 @@ The first iteration of the framework used XSLT to transform the canonical RDF/XM
 
 These transformations require Python and the libraries can be installed by pip.
 
-`sudo apt-get install python3`
-`sudo apt-get install python3-rdflib`
+`sudo apt-get install python3 python3-rdflib`
 
 If you are using a different distro that uses pip, then use pip to install RDFLib
 
